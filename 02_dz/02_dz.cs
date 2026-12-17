@@ -1,5 +1,4 @@
-﻿// 02_DZ/Program.cs
-
+﻿
 #region Task 1
 /*
 Завдання 1
