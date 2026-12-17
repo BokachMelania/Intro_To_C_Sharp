@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="01_dz/01_dz.csproj" />
+  <Project Path="02_Array_Method/02_Array_Method.csproj" />
+  <Project Path="02_dz/02_dz.csproj" />
+  <Project Path="03_02_StringBuilder/03_02_StringBuilder.csproj" />
+  <Project Path="03_dz/03_dz.csproj" />
+  <Project Path="03_String/03_String.csproj" />
+  <Project Path="04_dz/04_dz.csproj" />
+  <Project Path="04_OOP/04_OOP.csproj" />
+  <Project Path="Intro_To_C_Sharp/Intro_To_C_Sharp.csproj" />
+</Solution>
