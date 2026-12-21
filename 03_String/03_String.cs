@@ -76,10 +76,9 @@ Console.WriteLine(date);
 
 decimal money = 35.08m;
 
-CultureInfo culture = new CultureInfo("de-DE")
+CultureInfo culture = new CultureInfo("de-DE");
 
-Console.WriteLine($"Price of product:{money.ToString("C2",culture}) $");
-
+Console.WriteLine($"Price of product:{money.ToString("C2", culture)} $");
 
 
 
