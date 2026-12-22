@@ -1,69 +1,89 @@
-﻿// _04_Dz
+﻿//7. Створити масив (не менше 5 елементів) об'єктів створеного класу та показати інформацію по кожному.
+Freezer[] freezer = {
 
+     new Freezer(),
+     new Freezer(-5,-23),
+     new Freezer(6500,-10,-20,60,60) ,
+     new Freezer(8000,20,20,60,60) ,
+     new Freezer(10000,-5,-10,-5,-3)
 
-/*1 
-
- */
-
-partial class Freezer  // print
+};
+foreach (Freezer item in freezer)
+{
+    Console.WriteLine(item);
+}
+partial class Freezer  // Поля
 {
     //1.Реалізувати не менше п'яти закритих полів (різних типів),що представляють основні характеристики класу.
-    private string price;
-    private string maxTemperature;
-    private string minTemperature;
-    private string height;
-    private string width;
+    private decimal price;
+    private double maxTemperature;
+    private double minTemperature;
+    private int height;
+    private int width;
 
     //2. Створити не менше двох статичних полів (різних типів), що представляють спільні характеристики об'єктів даного класу.
     static private string firm;
     static private string color;
 
-    public void PrintInfo()
+   
+}
+partial class Freezer // Property
+{
+
+    public decimal Price
     {
-        Console.WriteLine(
-            $"Price: {price} " +
-            $"Max temperature: {maxTemperature} " +
-            $"Min temperature: {minTemperature} " +
-            $"Height: {height} " +
-            $"Width: {width} " +
-            $"Firm: {firm} " +
-            $"Color: {color} "
-        );
+        get { return price; }
+        set {
+            if (value > 0)
+                price = value;
+            else
+                price = 0;
+        }
+    }
+    public int Height
+    {
+        get { return height; }
+        set {
+            if (value > 0)
+                height = value;
+            else
+                height = 0;
+        }
+    }
+    public int Width
+    {
+        get { return width; }
+        set
+        {
+            if (value > 0)
+                width = value;
+            else
+                width = 0;
+        }
+    }
+    public double MaxTemperature
+    {
+        get { return maxTemperature; }
+        set
+        {
+            if (value < 0)
+                maxTemperature = value;
+            else
+                maxTemperature = -15;
+        }
+    }
+    public double MinTemperature
+    {
+        get { return minTemperature; }
+        set
+        {
+            if (value < 0)
+                minTemperature = value;
+            else
+                minTemperature = -35;
+        }
     }
 }
-partial class Freezer //Property (get+set)
-{
-    //7. Створити масив(не менше 5 елементів) об'єктів створеного класу та показати інформацію по кожному.
-
-    Freezer[] freezers = new Freezer[7];
-
-
-}
-partial class Freezer //constructor
-{
-    // 3. Створити статичний конструктор для ініціалізації статичних полів.
-    static Freezer()
-    {
-        color = "white";
-        firm = "Bosch";
-    }
-    Freezer() : this(5600, -6, -24, 120, 150, "Bosch", "white") { }
-
-    //4. Обов'язковою вимогою є реалізація декількох перевантажених конструкторів, 
-    //аргументи яких визначаються студентом,
-    //виходячи із специфіки реалізованого класу і
-    //так само реалізація конструктора за замовчуванням. 
-
-    public override string ToString()
-    {
-        return $"Price: {price} " +
-            $"Firm: {firm} " +
-            $"Color: {color} " +
-            $"Max temperature: {maxTemperature} " +
-            $"Min temperature: {minTemperature} " +
-            $"Height: {height} " +
-            $"Width: {width} ";
-    }
 
 
 
@@ -71,42 +91,3 @@ partial class Freezer //constructor
 
 
 
-
-/*
-ТЕМА: Classes. Properties
-
-Завдання 1:
-
-Розробити клас «Freezer», який описує морозильну камеру з дотриманням наступних вимог:
-
-1. Реалізувати не менше п'яти закритих полів (різних типів), 
-
-що представляють основні характеристики класу.
- 
-2. Створити не менше двох статичних полів (різних типів), що представляють 
-
-спільні характеристики 
-
-об'єктів даного класу.
-
-3. Створити статичний конструктор для ініціалізації статичних полів.
-
-4. Обов'язковою вимогою є реалізація декількох перевантажених конструкторів, 
-
-аргументи яких визначаються студентом, 
-
-виходячи із специфіки реалізованого класу і
-
-так само реалізація конструктора за замовчуванням. 
-
-По можливості застосувати делегування конструкторів.
- 
-5. Перевизначити алгоритм методу ToString(), 
-
-який буде повертати інформацію про об’єкт у вигляді рядка.
- 
-6. Перенести описи всіх методів в інший файл, використовуючи partial class.
- 
-7. Створити масив (не менше 5 елементів) об'єктів створеного класу та показати інформацію по кожному.
-  
-*/
